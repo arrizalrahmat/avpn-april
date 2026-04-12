@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad" x1="76" y1="256" x2="460" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#b000ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Dark background -->
+  <rect width="512" height="512" rx="112" fill="#0a0a14"/>
+
+  <!-- Neon glow layer -->
+  <g filter="url(#glow)" opacity="0.55">
+    <path d="M256,272 C196,368 76,368 76,256 C76,148 196,148 256,240"
+          stroke="#00f0ff" stroke-width="30" fill="none" stroke-linecap="round"/>
+    <line x1="76" y1="256" x2="206" y2="256"
+          stroke="#00e0ee" stroke-width="24" stroke-linecap="round"/>
+    <path d="M256,240 C316,148 436,152 436,228 L436,318 L460,318 C462,382 316,378 256,272"
+          stroke="#b000ff" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Back strand: left loop = "e" bowl -->
+  <path d="M256,272 C196,368 76,368 76,256 C76,148 196,148 256,240"
+        stroke="url(#grad)" stroke-width="30" fill="none" stroke-linecap="round"/>
+
+  <!-- "e" crossbar (merges into left wall of loop) -->
+  <line x1="76" y1="256" x2="206" y2="256"
+        stroke="url(#grad)" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- Front strand dark border (creates crossover depth) -->
+  <path d="M256,240 C316,148 436,152 436,228 L436,318 L460,318 C462,382 316,378 256,272"
+        stroke="#0a0a14" stroke-width="46" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Front strand: right loop = "L" shape -->
+  <path d="M256,240 C316,148 436,152 436,228 L436,318 L460,318 C462,382 316,378 256,272"
+        stroke="url(#grad)" stroke-width="30" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Subtle highlight on front strand -->
+  <path d="M256,240 C316,148 436,152 436,228 L436,318 L460,318 C462,382 316,378 256,272"
+        stroke="rgba(255,255,255,0.1)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
